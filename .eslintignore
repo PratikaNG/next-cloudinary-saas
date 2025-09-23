@@ -1,0 +1,3 @@
+app/generated/
+prisma/generated/
+app/generated/prisma/wasm.js

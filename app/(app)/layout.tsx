@@ -77,6 +77,8 @@ export default function AppLayout({
                         alt={
                           user.username || user.emailAddresses[0].emailAddress
                         }
+                        width={150}
+                        height={150}
                       />
                     </div>
                   </div>
